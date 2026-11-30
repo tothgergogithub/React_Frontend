@@ -1,3 +1,6 @@
+ import Header from "./Header";
+ import Footer from "./Footer";
+ import StudentList from "./StudentList";
  export default function App(){
 
  return(
@@ -6,41 +9,7 @@
   <StudentList></StudentList>
   <Footer></Footer>
   </>
- )
- function StudentCards(){
-  return(
-    <>
-    <p>Név: Tóth Botond</p>
-    <p>Szakma: Ács</p>
-    <p>Kedvenc Nyelv: Arab</p>
-    </>  
-  )
-}
-function StudentList(){
-  return(
-    <>
-    <StudentCards></StudentCards>
-    <StudentCards></StudentCards>
-    <StudentCards></StudentCards>
-    </>
-  )
-}
-
-
- function Header(){
-  return(
-    <>
-    <h5>Tanulói kurzuskatalógus és egy vízszintes elválasztó vonal</h5>
-    </>
-  )
-}
-function Footer(){
-  return(
-    <>
-    <h5>2026 Frontend</h5>
-    </>
-  )
-}
+)
 }
 
 
