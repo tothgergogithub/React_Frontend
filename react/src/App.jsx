@@ -1,46 +1,23 @@
- export default function App(){
+import Product from "./components/product"
+import "./App.css"
 
- return(
-  <>
-  <Header></Header>
-  <StudentList></StudentList>
-  <Footer></Footer>
-  </>
- )
- function StudentCards(){
+export default function App(){
   return(
     <>
-    <p>Név: Tóth Botond</p>
-    <p>Szakma: Ács</p>
-    <p>Kedvenc Nyelv: Arab</p>
-    </>  
-  )
-}
-function StudentList(){
-  return(
-    <>
-    <StudentCards></StudentCards>
-    <StudentCards></StudentCards>
-    <StudentCards></StudentCards>
+    <div className="student">
+    <Product name="Gép" prize="30000Ft" description="Jó gép"></Product>
+    </div>
+    <div className="student2">
+    <Product name="Dávid Szobor" prize="100 000 000Ft" description="Gyönyörű" className="student"></Product>
+    </div>
+    <div className="student3">
+    <Product name="TV" prize="500 000 000Ft" description="Nézhető Tv-t" className="student"></Product>
+    </div>
+    
+    
+    
     </>
   )
-}
-
-
- function Header(){
-  return(
-    <>
-    <h5>Tanulói kurzuskatalógus és egy vízszintes elválasztó vonal</h5>
-    </>
-  )
-}
-function Footer(){
-  return(
-    <>
-    <h5>2026 Frontend</h5>
-    </>
-  )
-}
 }
 
 
