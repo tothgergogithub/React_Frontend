@@ -1,10 +1,8 @@
-
-export default function StudentCard(){
+export default function GithubProfile({name, github}){
   return(
     <>
-    <p>Név: Tóth Botond</p>
-    <p>Szakma: Ács</p>
-    <p>Kedvenc Nyelv: Arab</p>
-    </>  
+      {github && <p>: Github: {name} </p>}
+      {!github && <p>Nincs Github Profile</p>}
+    </>
   )
 }

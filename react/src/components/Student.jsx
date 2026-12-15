@@ -1,9 +1,7 @@
-export default function Student({name, className, profession}){
+export default function Student({name, present}){
     return(
         <>
-        <h2>{name}</h2>
-        <h3>{className}</h3>
-        <p>{profession}</p>
+        <p> {present? "✅":  "❌"} {name}</p>
         </>
     )
 }
