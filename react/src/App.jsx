@@ -1,22 +1,40 @@
-import Student from './components/Student'
-import Admin from './Admin'
-import AgeCheck from './AgeCheck'
-import Login from './Login'
-import StudentCards from './components/StudentCard'
+import Product from "./components/product"
+import "./App.css"
+
 export default function App(){
   return(
     <>
-    <Student present = {false} name={"Kiss Péter"}/>
-
-    <Student present = {true} name={"Kiss Péter"}></Student>
+    <div className="student">
+    <Product name="Gép" prize="30000Ft" description="Jó gép"></Product>
+    </div>
+    <div className="student2">
+    <Product name="Dávid Szobor" prize="100 000 000Ft" description="Gyönyörű" className="student"></Product>
+    </div>
+    <div className="student3">
+    <Product name="TV" prize="500 000 000Ft" description="Nézhető Tv-t" className="student"></Product>
+    </div>
     
-    <AgeCheck props = {20}></AgeCheck>
     
-    <Login LoggedIn={false}></Login>
-    <StudentCard  ></StudentCard>
     
     </>
   )
+}
+
+
+ function Header(){
+  return(
+    <>
+    <h5>Tanulói kurzuskatalógus és egy vízszintes elválasztó vonal</h5>
+    </>
+  )
+}
+function Footer(){
+  return(
+    <>
+    <h5>2026 Frontend</h5>
+    </>
+  )
+}
 }
 
 
